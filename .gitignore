@@ -1,0 +1,7 @@
+# Données dérivées, trop lourdes pour GitHub (recréées par le notebook 01 depuis le zip officiel)
+data/2011.csv
+data/sqf2011.parquet
+
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
